@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_suave">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvNombrePais"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selecciona un país"
+            android:textColor="@color/azul_oscuro"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/ivBandera"
+            android:layout_width="220dp"
+            android:layout_height="140dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="24dp"
+            android:background="@color/white"
+            android:contentDescription="bandera del pais"
+            android:padding="4dp"
+            android:scaleType="fitCenter" />
+
+        <!-- tarjeta blanca con los datos -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvCapital"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="Capital: -"
+                android:textColor="@color/texto_principal"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/tvPoblacion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:text="Población: -"
+                android:textColor="@color/texto_principal"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/tvSuperficie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Superficie: -"
+                android:textColor="@color/texto_principal"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

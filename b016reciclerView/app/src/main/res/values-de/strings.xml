@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">b016reciclerView</string>
+    <string name="title">Liste</string>
+    <string name="tvTitle">Liste</string>
+    <string name="editTextText">Name eingeben</string>
+    <string name="button">Hinzufügen</string>
+</resources>

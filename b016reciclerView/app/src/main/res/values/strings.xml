@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">b016reciclerView</string>
+    <string name="title">recycler view</string>
+    <string name="tvTitle">recycler view</string>
+    <string name="editTextText">introduce nombre</string>"
+    <string name="button">agregar</string>
+</resources>
